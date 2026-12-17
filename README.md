@@ -20,3 +20,13 @@ Built and documented in public on [@emmawithhuman](https://www.youtube.com/@emma
 1. **Install `FFmpeg` (includes `ffprobe`):**
    ```bash
    brew install ffmpeg
+   
+## Usage
+# Default: Upscale to 1080p
+./scripts/upscale.sh clips
+
+# Upscale to 2K (2560x1440)
+./scripts/upscale.sh clips --2k
+
+# Upscale to 4K (3840x2160)
+./scripts/upscale.sh clips --4k
