@@ -1,0 +1,12 @@
+# Ignore downloaded Real-ESRGAN binaries and model weights
+tools/realesrgan/*
+!tools/realesrgan/.gitkeep
+
+# Ignore user video clips, upscaled outputs, and folder cache
+clips/
+upscaled/
+.last_folder
+*.mp4
+*.mov
+*.png
+.DS_Store
